@@ -1,5 +1,5 @@
 # PTCG-Asia-Deck-Importer-Plugin
-Some plugin / script to allow user to save time to "touch grass"
+A plugin / script to allow user to save time during deck importing to "touch grass"
 
 <details>
 <summary><h1>Problem Statement</h1></summary>
@@ -37,7 +37,7 @@ Some plugin / script to allow user to save time to "touch grass"
 
 - A plugin / script with simplified deck import workflow and card rarity selection.
 
-## Installation
+## Installation (TODO)
 
 
 ## Using the plugin
